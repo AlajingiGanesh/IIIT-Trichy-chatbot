@@ -1,0 +1,65 @@
+/* src/index.css */
+
+/* These are standard Tailwind directives. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theme (default) CSS variables */
+:root {
+  --background-start: 240 50% 98%;
+  /* from-blue-50 */
+  --background-end: 200 100% 97%;
+  /* to-blue-100 */
+  --text-primary: #1f2937;
+  /* text-gray-800 */
+  --text-secondary: #4b5563;
+  /* text-gray-600 */
+  --surface-primary: rgba(255, 255, 255, 0.8);
+  /* bg-white/80 */
+  --surface-secondary: #ffffff;
+  /* bg-white */
+  --border-color: #dbeafe;
+  /* border-blue-200 */
+}
+
+/* Dark theme CSS variables */
+[data-theme='dark'] {
+  --background-start: 224 71% 4%;
+  /* near black */
+  --background-end: 222 84% 8%;
+  /* dark blue */
+  --text-primary: #e5e7eb;
+  /* text-gray-200 */
+  --text-secondary: #9ca3af;
+  /* text-gray-400 */
+  --surface-primary: rgba(17, 24, 39, 0.8);
+  /* bg-gray-900/80 */
+  --surface-secondary: #1f2937;
+  /* bg-gray-800 */
+  --border-color: #374151;
+  /* border-gray-700 */
+}
+
+/* Background image for the entire page */
+body {
+  background-image: url('background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Animation for the chatbox border */
+@keyframes animated-border {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "greetings": [
+    "Greetings! I'm the IIIT Trichy virtual assistant. How can I help you learn about our campus today?",
+    "Hello! I'm here to answer your questions about IIIT Trichy. What's on your mind?",
+    "Welcome! Ask me anything about academics, hostels, or campus life at IIIT Trichy."
+  ],
+  "fallbackResponses": [
+    "I'm sorry, I don't have information on that topic right now. Could you try asking in a different way?",
+    "That's a great question. I'm still learning about that. Try asking me about academics, facilities, or admissions.",
+    "My apologies, I can't find an answer for that. Please feel free to explore the official IIIT Trichy website for more details.",
+    "I'm not sure how to answer that. I can help with questions about departments, hostels, and mess timings."
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What is IIIT Trichy's vision and mission?",
+      "answer": "The vision of IIIT Trichy is to achieve world-class excellence in Information Technology and allied areas. The mission includes imparting IT education, creating a hub for advanced research, and fostering an entrepreneurial culture."
+    },
+    {
+      "id": 2,
+      "question": "Which departments are there?",
+      "answer": "IIIT Trichy has the following departments:\n- Department of Computer Science and Engineering (CSE)\n- Department of Electronics and Communication Engineering (ECE)\n- Department of Mechanical Engineering (ME)\n- Department of Civil Engineering (CE)\n- Department of Science and Humanities"
+    },
+    {
+      "id": 3,
+      "question": "Tell me about hostel facilities",
+      "answer": "IIIT Trichy provides well-furnished hostels for both boys and girls. The Boys Hostel is named 'Kalam Hall' and the Girls Hostel is named 'Infosys Foundation Block'. Both are located at the Oxford Engineering College Campus in Trichy."
+    },
+    {
+      "id": 4,
+      "question": "What are the dining hall and mess timings?",
+      "answer": "The Savithribai Phule Dining Hall serves approximately 300 students with the following timings:\n- **Breakfast**: 7:00 AM - 9:00 AM\n- **Lunch**: 12:30 PM - 2:00 PM\n- **Snacks**: 4:30 PM - 5:30 PM\n- **Dinner**: 7:00 PM - 9:00 PM"
+    },
+    {
+      "id": 5,
+      "question": "What academic programs are offered?",
+      "answer": "IIIT Trichy offers B.Tech. and Ph.D. programs. The B.Tech. programs are:\n- Computer Science and Engineering (CSE)\n- Electronics and Communication Engineering (ECE)"
+    },
+    {
+      "id": 6,
+      "question": "Who is the Director of the institute?",
+      "answer": "The Director of IIIT Trichy is Dr. N. V. S. N. Sarma."
+    },
+    {
+      "id": 7,
+      "question": "What is the highest package offered?",
+      "answer": "As of the 2023 passing out batch, the highest salary package offered to students is **20 LPA (Lakhs Per Annum)**."
+    },
+    {
+      "id": 8,
+      "question": "What is the average salary package?",
+      "answer": "For the 2023 passing out batch, the average salary package offered to students is **8.5 LPA (Lakhs Per Annum)**."
+    },
+    {
+      "id": 9,
+      "question": "Who are some of the faculty in the CSE department?",
+      "answer": "The Computer Science and Engineering department has several esteemed faculty members, including:\n- **Dr. A. Santhanavijayan**: Assistant Professor\n- **Dr. R. Balamurugan**: Assistant Professor\n- **Dr. S. Nagesh**: Assistant Professor"
+    },
+    {
+      "id": 10,
+      "question": "Who are some faculty in the ECE department?",
+      "answer": "The Electronics and Communication Engineering department faculty includes:\n- **Dr. G. Seetharaman**: Professor\n- **Dr. P. A. Krishnaveni**: Assistant Professor\n- **Dr. V. M. B. Kamal-ud-din**: Assistant Professor"
+    },
+    {
+      "id": 11,
+      "question": "What campus labs and facilities are available?",
+      "answer": "The institute has state-of-the-art laboratories for both CSE and ECE departments, including labs for Data Structures, Algorithms, Digital Electronics, and Communication Systems. There is also a central library with a vast collection of books and digital resources."
+    },
+    {
+      "id": 12,
+      "question": "Tell me about recent events at the college.",
+      "answer": "IIIT Trichy hosts a variety of technical and cultural events. Recently, the institute celebrated its 6th Institute Day. Other events include workshops on topics like AI & Machine Learning, guest lectures by industry experts, and cultural fests."
+    },
+    {
+      "id": 13,
+      "question": "How are admissions conducted?",
+      "answer": "Admissions to the B.Tech. programs are conducted through the Joint Seat Allocation Authority (JoSAA) and Central Seat Allocation Board (CSAB), based on the rank secured in the JEE (Main) examination."
+    },
+    {
+      "id": 14,
+      "question": "Where is the campus located?",
+      "answer": "IIIT Trichy is permanently located at Sethurapatti, Tiruchirappalli, Tamil Nadu - 620012."
+    },
+    {
+      "id": 15,
+      "question": "What are the official college timings?",
+      "answer": "The academic and administrative hours for the college are typically from **9:00 AM to 5:00 PM** on weekdays. Class schedules may vary depending on the specific department and year of study."
+    }
+  ]
+}
