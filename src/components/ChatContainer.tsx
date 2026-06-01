@@ -8,6 +8,7 @@ import { VoiceToggle } from './VoiceToggle';
 import { FloatingMascot } from './FloatingMascot';
 import faqDataJson from '../data/faqData.json';
 import { FAQ, Message, FAQData } from '../types';
+import logo from "../logo.jpeg";
 
 const faqData = faqDataJson as FAQData;
 
@@ -211,7 +212,7 @@ const handleSendMessage = async (text: string) => {
               <div className="flex items-center space-x-3 sm:space-x-4">
                 {/* ✅ Use public/logo.jpeg */}
                 <img
-                  src="/logo.jpeg"
+                  src={logo}
                   alt="College Logo"
                   className="w-12 h-12 sm:w-16 sm:h-16 object-contain rounded-md"
                 />
