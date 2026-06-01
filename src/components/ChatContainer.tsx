@@ -8,7 +8,6 @@ import { VoiceToggle } from './VoiceToggle';
 import { FloatingMascot } from './FloatingMascot';
 import faqDataJson from '../data/faqData.json';
 import { FAQ, Message, FAQData } from '../types';
-import logo from '../logo.jpeg';
 
 const faqData = faqDataJson as FAQData;
 
@@ -85,47 +84,63 @@ export const ChatContainer: React.FC = () => {
     return { bestMatch, related };
   };
 
-  const handleSendMessage = async (text: string) => {
-    const userMessage: Message = {
-      id: Date.now(),
-      text,
-      sender: 'user',
-      timestamp: new Date(),
-    };
+const handleSendMessage = async (text: string) => {
+  const userMessage: Message = {
+    id: Date.now(),
+    text,
+    sender: "user",
+    timestamp: new Date(),
+  };
 
-    setMessages((prev) => [...prev, userMessage]);
-    setIsTyping(true);
+  setMessages((prev) => [...prev, userMessage]);
+  setIsTyping(true);
 
-    await new Promise((resolve) => setTimeout(resolve, 1500));
+  // fake typing delay
+  await new Promise((resolve) => setTimeout(resolve, 800));
+  setIsTyping(false);
 
-    setIsTyping(false);
+  let responseText = "";
 
-    const { bestMatch, related } = findBestMatch(text);
-    let responseText: string;
+  // 🔎 Exact match
+  const exactMatch = faqData.faqs.find(
+    (f) => f.question.toLowerCase() === text.toLowerCase()
+  );
 
-    if (bestMatch) {
-      responseText = bestMatch.answer;
+  if (exactMatch) {
+    responseText = exactMatch.answer;
+  } else {
+    // 🔎 Partial match
+    const partialMatch = faqData.faqs.find((f) =>
+      text.toLowerCase().includes(f.question.toLowerCase()) ||
+      f.question.toLowerCase().includes(text.toLowerCase())
+    );
+
+    if (partialMatch) {
+      responseText = partialMatch.answer;
     } else {
-      responseText =
+      // 🤷‍♂️ fallback
+      const fallback =
         faqData.fallbackResponses[
           Math.floor(Math.random() * faqData.fallbackResponses.length)
         ];
+      responseText = fallback;
     }
+  }
 
-    const botMessage: Message = {
-      id: Date.now() + 1,
-      text: responseText,
-      sender: 'bot',
-      timestamp: new Date(),
-      relatedQuestions: related,
-    };
-
-    setMessages((prev) => [...prev, botMessage]);
-
-    if (isVoiceEnabled) {
-      speakText(responseText);
-    }
+  const botMessage: Message = {
+    id: Date.now() + 1,
+    text: responseText,
+    sender: "bot",
+    timestamp: new Date(),
   };
+
+  setMessages((prev) => [...prev, botMessage]);
+
+  if (isVoiceEnabled) {
+    speakText(responseText);
+  }
+};
+
 
   const speakText = (text: string) => {
     if ('speechSynthesis' in window) {
@@ -194,8 +209,9 @@ export const ChatContainer: React.FC = () => {
           <div className="bg-[var(--surface-primary)] backdrop-blur-sm border-b border-[var(--border-color)] px-4 sm:px-6 py-3 sm:py-4 shadow-sm">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center space-x-3 sm:space-x-4">
+                {/* ✅ Use public/logo.jpeg */}
                 <img
-                  src={logo}
+                  src="/logo.jpeg"
                   alt="College Logo"
                   className="w-12 h-12 sm:w-16 sm:h-16 object-contain rounded-md"
                 />
