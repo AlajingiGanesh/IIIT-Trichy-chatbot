@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./App.css";
+import logo from "./logo.jpeg";
 
 interface Message {
   sender: "user" | "bot";
@@ -49,10 +50,10 @@ const App: React.FC = () => {
         {/* Header */}
         <div className="flex items-center p-4 border-b bg-gradient-to-r from-green-400 to-blue-500">
           <img
-            src={`${import.meta.env.BASE_URL}logo.jpeg`}
-            alt="College Logo"
-            className="h-12 w-12 object-contain rounded-full mr-3"
-          />
+              src={logo}
+              alt="College Logo"
+              className="h-12 w-12 object-contain rounded-full mr-3"
+            />
           <div>
             <h1 className="text-lg font-bold text-white">
               Indian Institute of Information Technology Trichy
